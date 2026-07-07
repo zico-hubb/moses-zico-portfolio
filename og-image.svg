@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Moses Zico portfolio preview">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1080" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10131a" />
+      <stop offset="0.55" stop-color="#0d5c75" />
+      <stop offset="1" stop-color="#1f7a5c" />
+    </linearGradient>
+    <linearGradient id="card" x1="190" y1="120" x2="1010" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="rgba(255,255,255,0.12)" />
+      <stop offset="1" stop-color="rgba(255,255,255,0.04)" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1030" cy="138" r="128" fill="rgba(255,255,255,0.08)" />
+  <circle cx="1030" cy="138" r="70" fill="rgba(255,255,255,0.14)" />
+  <rect x="84" y="84" width="1032" height="462" rx="48" fill="url(#card)" stroke="rgba(255,255,255,0.16)" />
+  <text x="150" y="204" fill="#f7f5ef" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="4">MOSES ZICO</text>
+  <text x="150" y="314" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800">Full-Stack AI Systems Developer</text>
+  <text x="150" y="382" fill="rgba(247,245,239,0.9)" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="400">Automation, healthcare software, analytics, compliance, and Web3 products.</text>
+  <text x="150" y="466" fill="#f7f5ef" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Nairobi, Kenya</text>
+  <text x="150" y="516" fill="rgba(247,245,239,0.82)" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400">Portfolio and contact: github.com/zico-hubb</text>
+</svg>
